@@ -1,0 +1,23 @@
+{
+  "q1": {
+    "model_file_count": 2,
+    "model_total_bytes": 70026827,
+    "submission_md5": {
+      "submission_q1.csv": "1e1df5a2080fa3f0a38b2b819a640b8f"
+    }
+  },
+  "q2": {
+    "model_file_count": 42,
+    "model_total_bytes": 181476784,
+    "submission_md5": {
+      "submission_q2.csv": "6e03749165cbb0b4afed30ddb9b9ba82"
+    }
+  },
+  "q3": {
+    "model_file_count": 72,
+    "model_total_bytes": 59070205,
+    "submission_md5": {
+      "submission_q3.csv": "74484a49e0b1dcd75b1ec3ead997d289"
+    }
+  }
+}

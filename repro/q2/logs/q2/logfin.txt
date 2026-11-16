@@ -1,0 +1,26 @@
+gap rows: caseA 6151 caseB 2567 unusable 66
+train rows A 49387 B 55248
+fit A models
+  sep fitted 2
+  sep fitted 3
+  sep fitted 4
+  uni fitted 0
+  uni fitted 1
+  uni fitted 2
+fit B models
+  sep fitted 2
+  sep fitted 3
+  sep fitted 4
+  uni fitted 0
+  uni fitted 1
+  uni fitted 2
+t5hat range [11.3  15.9  23.11]
+pred nan 66
+filled from baseline: 0
+        count    mean    std     min     25%     50%     75%     max
+layer                                                               
+2      8713.0  23.257  3.483  16.215  21.993  23.761  26.396  29.153
+3      8712.0  23.153  3.543  12.402  21.803  23.757  26.290  29.106
+4      8636.0  22.679  3.712  12.402  21.273  23.611  25.736  28.886
+mean |pred - baseline|: 0.6583
+written (26061, 4)

@@ -1,0 +1,6 @@
+extra tanh cols: 16
+block A24: train 42421 val 6108 extra=tanh
+  [direct] A24: 0.4755 (pchip ref 0.9958) per-layer [0.1744 0.3479 0.7258] n=6108
+  [sep] A24: 0.4968 (pchip ref 0.9958) per-layer [0.2056 0.3756 0.7464] n=6108
+  [uni] A24: 0.5032 (pchip ref 0.9958) per-layer [0.1934 0.3662 0.7669] n=6108
+  [rat] A24: 0.4950 (pchip ref 0.9958) per-layer [0.1675 0.3526 0.7634] n=6108

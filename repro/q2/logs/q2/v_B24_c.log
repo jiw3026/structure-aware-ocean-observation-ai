@@ -1,0 +1,11 @@
+block B24: train 51820 val 2580 extra=
+  [direct] B24: 0.0606 (pchip ref 1.4785) per-layer [0.0259 0.046  0.0908] n=2580
+  [sep] B24: 0.0910 (pchip ref 1.4785) per-layer [0.0337 0.067  0.1386] n=2580
+  [uni] B24: 0.1050 (pchip ref 1.4785) per-layer [0.0448 0.0702 0.1617] n=2580
+  [rat] B24: 0.0580 (pchip ref 1.4785) per-layer [0.0257 0.045  0.0861] n=2580
+  t5 imputation RMSE on B24: 1.9281 (n=2556)
+  [twostage] B24: 0.4997 (pchip ref 1.4785) per-layer [0.2214 0.3601 0.7553] n=2580
+  [blend0.3] B24: 0.3549 (pchip ref 1.4785) per-layer [0.1566 0.2551 0.537 ] n=2580
+  [blend0.5] B24: 0.2594 (pchip ref 1.4785) per-layer [0.1139 0.1859 0.3928] n=2580
+  [blend0.7] B24: 0.1660 (pchip ref 1.4785) per-layer [0.0721 0.1186 0.2518] n=2580
+saved components -> comp_B24.npz

@@ -1,0 +1,16 @@
+{
+  "package_version": "final-split-q1",
+  "python_recommended": "3.14.x",
+  "os_recommended": "Windows 10/11 + WSL2(Ubuntu) or Ubuntu 26.04 x86_64",
+  "threads": 2,
+  "submission_md5": {
+    "submission_q1.csv": "1e1df5a2080fa3f0a38b2b819a640b8f"
+  },
+  "source_lineage": {
+    "Q1": "v9 Q1 / 2-seed 6-class LightGBM + post_cfg4"
+  },
+  "model_counts": {
+    "Q1_lightgbm": 2
+  },
+  "verified_on_user_pc": "Windows + WSL2; raw data -> predict -> exact MD5 PASS"
+}

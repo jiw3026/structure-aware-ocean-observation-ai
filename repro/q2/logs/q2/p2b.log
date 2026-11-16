@@ -1,0 +1,13 @@
+caseA 6151 caseB 2567
+pred nan rows 66
+filled from baseline: 0
+rows 26061 layers [2, 3, 4]
+vs shipped best: mean|diff| 0.0389  max 1.2345  corr 0.99980
+  caseA rows mean|diff| 0.0261
+  caseB rows mean|diff| 0.0727
+        count    mean    std     min     25%     50%     75%     max
+layer                                                               
+2      8713.0  23.288  3.452  16.310  21.993  23.775  26.388  29.120
+3      8712.0  23.243  3.417  12.402  21.946  23.765  26.260  29.060
+4      8636.0  23.003  3.286  12.402  21.471  23.660  25.799  28.906
+written submission_p2b.csv

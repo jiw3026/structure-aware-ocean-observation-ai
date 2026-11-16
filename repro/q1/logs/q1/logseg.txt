@@ -1,0 +1,21 @@
+candidates 227
+candidate coverage of positives: 0.9068 cand rows frac 0.047
+segments 227 positive 159
+  thr 0.1: pointwise F1 0.884148 pos 0.0422
+  thr 0.2: pointwise F1 0.885039 pos 0.0411
+  thr 0.3: pointwise F1 0.885039 pos 0.0411
+  thr 0.4: pointwise F1 0.892730 pos 0.0401
+  thr 0.5: pointwise F1 0.892730 pos 0.0401
+  thr 0.6: pointwise F1 0.891169 pos 0.0399
+  thr 0.7: pointwise F1 0.897164 pos 0.0394
+best (0.7, np.float64(0.8971640815545743))
+                     size      mean
+at                                 
+none               744580  0.003311
+noise                9442  0.968227
+drift                8575  0.852945
+offset               7296  0.678317
+flatline             6030  1.000000
+flatline+drift        150  1.000000
+flatline+flatline     132  1.000000
+spike                 101  0.683168

@@ -1,0 +1,6 @@
+seed 0 done
+seed 1 done
+test positive rate 0.0353
+{'flatline': 2406, 'drift': 1489, 'noise': 1206, 'offset': 795, 'spike': 69}
+{'G-ORS': 0.0378, 'I-ORS': 0.0353, 'S-ORS': 0.0348}
+written (169011, 6) 0.0353

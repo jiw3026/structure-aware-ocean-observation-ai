@@ -1,0 +1,28 @@
+{
+  "package_version": "final-split-q3-exact",
+  "python_recommended": "3.14.3",
+  "os_recommended": "Windows 10/11 + WSL2(Ubuntu); Ubuntu x86_64",
+  "threads": 2,
+  "critical_build_condition": {
+    "HS_MIN": 1.0,
+    "expected_train_ds_shape": [
+      44141,
+      371
+    ],
+    "expected_test_ds_shape": [
+      200,
+      359
+    ]
+  },
+  "submission_md5": {
+    "submission_q3.csv": "74484a49e0b1dcd75b1ec3ead997d289"
+  },
+  "source_lineage": {
+    "Q3": "final leaderboard Q3 configs/blend + saved 72 LightGBM boosters; build threshold fixed to HS_MIN=1.0"
+  },
+  "model_counts": {
+    "Q3_lightgbm": 72
+  },
+  "model_bundle_sha256": "0cdf759b3a59310040c87eaa9e5b9b5f7f50a6eaefbacd406af7efc82eac8f69",
+  "verified_on_user_pc": "Windows + WSL2; official raw data -> build.py 1.0 -> saved boosters -> exact MD5 PASS"
+}

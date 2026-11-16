@@ -1,0 +1,16 @@
+116 feats; aug (1436414, 116)
+G-ORS_2025: F1 0.8180 @0.86
+I-ORS_2025: F1 0.8419 @0.44
+S-ORS_2024: F1 0.8937 @0.82
+S-ORS_2025: F1 0.9376 @0.48
+OOF pointwise F1 0.891981 thr 0.58
+                     size      mean
+atype                              
+none               744580  0.002949
+noise                9442  0.963885
+drift                8575  0.777376
+offset               7296  0.707511
+flatline             6030  0.999834
+flatline+drift        150  1.000000
+flatline+flatline     132  1.000000
+spike                 101  0.891089

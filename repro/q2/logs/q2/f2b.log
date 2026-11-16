@@ -1,0 +1,26 @@
+features: 191 common ( 16 thermocline )
+gap rows: caseA 6151 caseB 2567 unusable 66
+train rows A 49387 B 55248
+fit A models
+  sep+rat fitted L 2
+  sep+rat fitted L 3
+  sep+rat fitted L 4
+  uni fitted 0
+  uni fitted 1
+  uni fitted 2
+fit B models
+  sep+rat fitted L 2
+  sep+rat fitted L 3
+  sep+rat fitted L 4
+  uni fitted 0
+  uni fitted 1
+  uni fitted 2
+pred nan rows 66
+filled from baseline: 0
+        count    mean    std     min     25%     50%     75%     max
+layer                                                               
+2      8713.0  23.289  3.452  16.309  22.008  23.775  26.388  29.120
+3      8712.0  23.243  3.417  12.402  21.956  23.765  26.260  29.060
+4      8636.0  22.993  3.295  12.402  21.438  23.660  25.799  28.906
+vs shipped best: mean|diff| 0.0368 max 0.9955 corr 0.99982
+written (26061, 4)

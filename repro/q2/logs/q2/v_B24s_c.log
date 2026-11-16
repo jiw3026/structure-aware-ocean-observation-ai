@@ -1,0 +1,12 @@
+extra tanh cols: 16
+block B24s: train 48262 val 6126 extra=tanh
+  [direct] B24s: 0.6574 (pchip ref 2.9851) per-layer [0.2247 0.4202 1.0342] n=6126
+  [sep] B24s: 0.9663 (pchip ref 2.9851) per-layer [0.3339 0.6291 1.5145] n=6126
+  [uni] B24s: 0.9626 (pchip ref 2.9851) per-layer [0.3508 0.6724 1.4847] n=6126
+  [rat] B24s: 0.6487 (pchip ref 2.9851) per-layer [0.2203 0.4121 1.0218] n=6126
+  t5 imputation RMSE on B24s: 2.5118 (n=6151)
+  [twostage] B24s: 1.1584 (pchip ref 2.9851) per-layer [0.6514 0.7529 1.742 ] n=6126
+  [blend0.3] B24s: 0.9558 (pchip ref 2.9851) per-layer [0.4882 0.6203 1.4552] n=6126
+  [blend0.5] B24s: 0.8379 (pchip ref 2.9851) per-layer [0.3867 0.5425 1.2893] n=6126
+  [blend0.7] B24s: 0.7414 (pchip ref 2.9851) per-layer [0.2981 0.4781 1.154 ] n=6126
+saved components -> comp_B24s_tanh.npz
