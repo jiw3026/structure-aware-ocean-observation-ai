@@ -96,7 +96,11 @@ For exact prediction replay, restore the corresponding organizer data and archiv
 
 ## Poster
 
-A 90 cm × 120 cm poster based on this project is being prepared for the **2026 Fall Meeting of the Korean Society of Oceanography**. The final poster PDF will be archived in [`poster/`](poster/) after presentation.
+A 90 cm × 120 cm poster based on this project was presented at the **2026 Fall Meeting of the Korean Society of Oceanography** (student poster session).
+
+[Poster PDF (Korean)](poster/KSO2026_ocean_observation_AI_poster.pdf)
+
+The poster contains summary figures and metrics only; the competition-provided raw data are not included (see [`DATA_POLICY.md`](DATA_POLICY.md)).
 
 ---
 
